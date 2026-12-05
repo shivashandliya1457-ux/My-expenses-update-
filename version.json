@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "4.5",
-  "version": "4.5",
+  "versionCode": 19,
+  "versionName": "4.6",
+  "version": "4.6",
   "apkUrl": "https://github.com/shivashandliya1457-ux/My-expenses-update-/raw/main/app.apk",
   "downloadUrl": "https://github.com/shivashandliya1457-ux/My-expenses-update-/raw/main/app.apk",
-  "releaseNotes": "v4.5: Fixed Monthly & Yearly Expenses to show selected month/year accurately (0 if none) while keeping Total Expenses all-time; Added Month & Year quick picker; Added manual Monthly Credit & automatic Monthly Saving (Monthly Credit - Monthly Expenses) with full backup & cloud sync.",
-  "whatsNew": "v4.5: Fixed Monthly & Yearly Expenses to show selected month/year accurately (0 if none) while keeping Total Expenses all-time; Added Month & Year quick picker; Added manual Monthly Credit & automatic Monthly Saving (Monthly Credit - Monthly Expenses) with full backup & cloud sync.",
-  "releaseDate": "23 Nov 2026",
+  "releaseNotes": "v4.6: Main expense history now shows ONLY the selected month's expenses by default (select Total to view all history); Updated Chart icon with interactive multi-color Expense Donut Chart featuring Selected Month, Choose Other Month, and Total modes plus clickable category drill-down history.",
+  "whatsNew": "v4.6: Main expense history now shows ONLY the selected month's expenses by default (select Total to view all history); Updated Chart icon with interactive multi-color Expense Donut Chart featuring Selected Month, Choose Other Month, and Total modes plus clickable category drill-down history.",
+  "releaseDate": "05 Dec 2026",
   "forceUpdate": true
 }
